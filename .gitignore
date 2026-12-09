@@ -1,0 +1,6 @@
+.DS_Store
+
+# Design record: how this got built, not what it is.
+# Excluded from the public repo because the run logs contain real student
+# business data. Keep it local; it is not backed up by this repo.
+dev/
